@@ -1,0 +1,35 @@
+---
+name: Bug Report
+about: Create a report to help us improve the course materials
+title: '[BUG] '
+labels: bug
+assignees: ''
+---
+
+## Describe the Bug
+A clear and concise description of what the bug is.
+
+## Location
+- Module/Section: [e.g., Module 1 - Prompt Engineering]
+- File: [e.g., accelerator/module1_prompting/example.py]
+- Page/URL: [if applicable]
+
+## To Reproduce
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '...'
+3. See error
+
+## Expected Behavior
+A clear and concise description of what you expected to happen.
+
+## Screenshots
+If applicable, add screenshots to help explain your problem.
+
+## Environment
+- OS: [e.g. Windows, macOS, Linux]
+- Browser: [if applicable]
+- Python/Node version: [if applicable]
+
+## Additional Context
+Add any other context about the problem here.
