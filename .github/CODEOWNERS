@@ -1,0 +1,26 @@
+# CODEOWNERS - Code review policy
+# Owners will be requested review on PRs that match these patterns
+
+# Default owners for everything in the repo
+* @rbuchananInrhythm/inrhythm-core-team
+
+# Python accelerator content
+/accelerator/ @rbuchananInrhythm/inrhythm-core-team
+
+# Course website (React/TypeScript)
+/course-website/ @rbuchananInrhythm/inrhythm-core-team @rbuchananInrhythm/web-team
+
+# Homework assignments
+/homework/ @rbuchananInrhythm/inrhythm-core-team
+
+# Module content
+/module-*/ @rbuchananInrhythm/inrhythm-core-team
+
+# Resources
+/resources/ @rbuchananInrhythm/inrhythm-core-team
+
+# Setup instructions
+/setup/ @rbuchananInrhythm/inrhythm-core-team
+
+# GitHub workflows
+/.github/workflows/ @rbuchananInrhythm/inrhythm-core-team
